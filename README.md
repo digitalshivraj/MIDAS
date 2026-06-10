@@ -1,3 +1,4 @@
+## HEAD
 # M.I.D.A.S. (Mathematical Intelligence for Dynamic Automated Scalping)
 
 An institutional-grade autonomous trading system for XAUUSD (Gold Spot), utilizing Digital Signal Processing and Machine Learning to execute high-precision trades.
@@ -18,3 +19,7 @@ An institutional-grade autonomous trading system for XAUUSD (Gold Spot), utilizi
 - **v3.4 Institutional Hub**: Live/Active
 - **Execution**: MetaTrader 5 (IC Markets SC-Demo)
 - **Status**: Stable, High-Frequency Scalping Node
+=======
+# MIDAS
+Mathematical Intelligence for Dynamic Automated Scalping (M.I.D.A.S.)  An institutional-grade autonomous trading system for XAUUSD (Gold Spot), utilizing Digital Signal Processing (DSP) and Machine Learning (XGBoost/GMM) to execute high-precision scalping strategies. Designed for sub-millisecond execution via native MetaTrader 5 C++ integration.
+>>>>>>> 4ca9e11c40356d1ebc61531ed2b7e98d64a57dfb
