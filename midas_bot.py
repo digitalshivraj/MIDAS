@@ -10,7 +10,7 @@ C = {"BLUE": "\033[38;2;0;150;255m", "PURPLE": "\033[38;2;200;0;255m", "YELLOW":
      "GREEN": "\033[38;2;0;255;0m", "RED": "\033[38;2;255;50;50m", "WHITE": "\033[38;2;255;255;255m", "RESET": "\033[0m"}
 
 CONFIG = {
-    "login": 52856234, "password": "hYlFb6E&!7qzlp", "server": "ICMarketsSC-Demo",
+    "login": int(os.environ["MT5_LOGIN"]), "password": os.environ["MT5_PASSWORD"], "server": os.environ["MT5_SERVER"],
     "symbol": "XAUUSD", "magic": 99991, "min_confidence": 70.0,
     "lot_size": 0.01, "sl_pips": 400, "tp_pips": 800,
     "max_spread": 60
