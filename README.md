@@ -1,7 +1,6 @@
-## HEAD
 # M.I.D.A.S. (Mathematical Intelligence for Dynamic Automated Scalping)
 
-An institutional-grade autonomous trading system for XAUUSD (Gold Spot), utilizing Digital Signal Processing and Machine Learning to execute high-precision trades.
+A research trading system for XAUUSD (Gold Spot) that uses Digital Signal Processing and Machine Learning to filter and size trades.
 
 ## Architecture
 - **Layer 1**: DSP (Kalman Filter + Wavelet DWT) for noise reduction.
@@ -16,10 +15,15 @@ An institutional-grade autonomous trading system for XAUUSD (Gold Spot), utilizi
 - **Math Core**: NumPy, Scipy, Pandas, PyWavelets, Scikit-learn, XGBoost
 
 ## Project Status
-- **v3.4 Institutional Hub**: Live/Active
-- **Execution**: MetaTrader 5 (IC Markets SC-Demo)
-- **Status**: Stable, High-Frequency Scalping Node
-=======
-# MIDAS
-Mathematical Intelligence for Dynamic Automated Scalping (M.I.D.A.S.)  An institutional-grade autonomous trading system for XAUUSD (Gold Spot), utilizing Digital Signal Processing (DSP) and Machine Learning (XGBoost/GMM) to execute high-precision scalping strategies. Designed for sub-millisecond execution via native MetaTrader 5 C++ integration.
->>>>>>> 4ca9e11c40356d1ebc61531ed2b7e98d64a57dfb
+- **Closed research.** MIDAS was the first phase of a three-phase research program on XAUUSD (MIDAS, APEX, ARIA).
+- Walk-forward backtests with realistic trading costs showed no tradable edge, so the program was closed. The full write-up is on [my profile](https://github.com/digitalshivraj).
+- The bot ran on a MetaTrader 5 demo account only.
+
+## Running it
+Set the MetaTrader 5 account in environment variables before starting the bot:
+
+```
+MT5_LOGIN=<account number>
+MT5_PASSWORD=<account password>
+MT5_SERVER=<broker server name>
+```
